@@ -1,0 +1,42 @@
+{
+  "collections": {
+    "reviews": {
+      "schema": {
+        "name": "string",
+        "rating": "number",
+        "comment": "string",
+        "cakeFlavor": "string",
+        "createdAt": "string"
+      }
+    },
+    "orders": {
+      "schema": {
+        "customerName": "string",
+        "customerEmail": "string",
+        "customerPhone": "string",
+        "deliveryAddress": "string",
+        "deliveryDate": "string",
+        "cakeFlavor": "string",
+        "cakeSize": "string",
+        "customMessage": "string",
+        "fillings": "string",
+        "frosting": "string",
+        "paymentMethod": "string",
+        "paymentStatus": "string",
+        "pesapalReference": "string",
+        "amount": "number",
+        "createdAt": "string"
+      }
+    },
+    "cakes": {
+      "schema": {
+        "name": "string",
+        "flavor": "string",
+        "description": "string",
+        "pricePerKg": "number",
+        "image": "string",
+        "tag": "string"
+      }
+    }
+  }
+}

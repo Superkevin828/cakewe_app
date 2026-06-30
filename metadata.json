@@ -1,0 +1,6 @@
+{
+  "name": "Dark Velvet Cake Shop",
+  "description": "An elegant, full-featured dark-themed website for a premium cake-making business, featuring a luscious flavor catalog, live image gallery, customer reviews, order customizer, and seamless payment flows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

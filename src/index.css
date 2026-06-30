@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, Cambria, serif;
+
+  /* Custom colors to match Velvet & Crumb's sophisticated theme */
+  --color-amber-400: #E5C158;
+  --color-amber-500: #D4AF37; /* Metallic Gold */
+  --color-amber-600: #B38F1D;
+  --color-slate-950: #050505; /* Deep rich dark background */
+  --color-slate-900: #111111; /* Dark section backgrounds */
+  --color-slate-800: #1a1a1a; /* Elegant slate border */
+  --color-slate-850: #222222;
+}
+
+/* Beautiful custom scrollbar for reviews stream */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #050505;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #1a1a1a;
+  border-radius: 3px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37;
+}
+
